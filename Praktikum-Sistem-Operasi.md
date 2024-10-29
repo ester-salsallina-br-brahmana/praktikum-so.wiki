@@ -1,7 +1,7 @@
-Nama           : Ester Salsallina BR Brahmana  
-Nim            : 09011182328016  
-Kelas          : SK3A  
-Dosen Pengampu : Adi Hermansyah, S.Kom., M.T  
+**Nama           : Ester Salsallina BR Brahmana  **
+**Nim            : 09011182328016  **
+**Kelas          : SK3A  **
+**Dosen Pengampu : Adi Hermansyah, S.Kom., M.T  **
 
 
 ***
